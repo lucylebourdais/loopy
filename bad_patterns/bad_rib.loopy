@@ -1,0 +1,14 @@
+project: "Bad Rib (should trigger errors)"
+gauge: 4 in = 10 sts, 12 rows
+
+
+cast_on 41 sts
+
+for 2 in:
+    row: (k2, p2) to end.
+end
+
+row: k50.
+
+row: k10.
+

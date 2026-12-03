@@ -1,0 +1,12 @@
+project: "Bad Structure (should trigger warnings)"
+gauge: 4 in = 10 sts, 12 rows
+
+cast_on 40 sts
+
+for 7.5 in:
+    row: k to end.
+end
+
+bind_off
+
+row: k to end.
